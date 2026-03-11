@@ -1,4 +1,7 @@
-<h1>Introduction</h1>
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [Android app development](https://www.intuz.com/android-development)
+and [mobile app development](https://www.intuz.com/custom-app-development).
+<br><br>
 INTUZ is presenting an ScopeStorage Permission for android 11 to integrate inside your native Android-based application. 
 ScopeStorage is a simple component, which lets you easy for access andorid 11 file access permission. 
 <br/><br/>
